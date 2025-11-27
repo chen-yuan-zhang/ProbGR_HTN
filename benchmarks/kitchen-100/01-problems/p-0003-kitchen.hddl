@@ -14,11 +14,12 @@
   spaghetti cannelloni tortellini ravioli - noodles
  )
  (:htn
-  :tasks (and
-   (makeLettuce bowl1)
-   (makeNoodles spaghetti pot1)
-   (makeBolognese pan1)
-  )
+  :tasks (mtlt)
+  ;:tasks (and
+   ;(makeLettuce bowl1)
+   ;(makeNoodles spaghetti pot1)
+   ;(makeBolognese pan1)
+  ;)
   :ordering ( )
   :constraints ( ))
  (:init

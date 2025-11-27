@@ -271,11 +271,11 @@ void GroundPrefixEncoding::prefixEncoding(Model *htn, string sasPlan, encodingTy
     fOut << last - 1 << " -1" << endl;
 
     fOut << endl << ";; tasks (primitive and abstract)" << endl;
-	int numTasks;
+    int numTasks;
     if (encode == Verification)
-		numTasks = tdReachableT.size() + prefix.size();
-	else
-    	tdReachableT.size() + distPrefActions.size() + prefix.size();
+        numTasks = tdReachableT.size() + prefix.size();
+    else
+    	numTasks = tdReachableT.size() + distPrefActions.size() + prefix.size();
     // - reachable contains all tasks, i.e., the original actions
     // - for each distinct task in the prefix, there will be an additional abstract task
     // - for each task in the prefix, there will be an additional primitive action

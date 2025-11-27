@@ -1,1 +1,20 @@
 build/
+
+# PANDA framework executables (external dependencies)
+pandaPIparser
+pandaPIgrounder
+pplanner
+pandaPIengine
+
+# Temporary build directories for PANDA tools
+temp-parser/
+temp-grounder/
+temp-planner/
+
+# Generated files from examples
+*.psas
+*.pgr
+*.parsed
+*.log
+temp.parsed
+
